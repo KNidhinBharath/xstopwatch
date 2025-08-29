@@ -32,7 +32,7 @@ export default function Stopwatch() {
     <div style={{ textAlign: "center", marginTop: "20px" }}>
       <h1>Stopwatch</h1>
       <h2>
-        {minutes.toString().padStart(2, "0")}:
+        Time: {minutes.toString().padStart(1, "0")}:
         {seconds.toString().padStart(2, "0")}
       </h2>
       {
